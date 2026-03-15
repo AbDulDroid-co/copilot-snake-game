@@ -1,0 +1,99 @@
+/* Base reset and default font stack */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Inter, system-ui, sans-serif;
+}
+
+/* Page background and center container setup */
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0f172a;
+    color: #e2e8f0;
+    padding: 1rem;
+}
+
+/* Main game card style */
+.app {
+    width: min(100%, 600px);
+    background: #111827;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    padding: 1rem 1rem 1.25rem;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: .6rem;
+    font-size: 1.6rem;
+    letter-spacing: .5px;
+}
+
+.top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: .7rem;
+}
+
+.score {
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+button, select {
+    border: 0;
+    background: #2563eb;
+    color: #fff;
+    font-weight: 700;
+    padding: .35rem .7rem;
+    border-radius: .45rem;
+    cursor: pointer;
+    transition: .2s;
+    font-size: .9rem;
+}
+
+select {
+    background: #1f2937;
+    border: 1px solid #334155;
+    color: #e2e8f0;
+    font-weight: 600;
+    appearance: none;
+    padding-right: 1.1rem;
+}
+
+button:hover, select:hover {
+    background: #1d4ed8;
+}
+
+
+/* Board wrapper around canvas for border and padding */
+.board-wrap {
+    background: #0b1228;
+    border: 2px solid #334155;
+    border-radius: 14px;
+    padding: .35rem;
+    display: flex;
+    justify-content: center;
+}
+
+/* Canvas game grid style */
+canvas {
+    display: block;
+    background: #020617;
+    border-radius: 8px;
+    image-rendering: pixelated;
+}
+
+/* Instruction text style */
+p {
+    margin-top: .7rem;
+    text-align: center;
+    font-size: .9rem;
+    color: #cbd5e1;
+}

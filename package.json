@@ -1,0 +1,12 @@
+{
+  "name": "classic-snake",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "live-server --port=8000 --host=127.0.0.1 --entry-file=index.html --watch=.",
+    "start": "node -e \"require('child_process').spawn('python3', ['-m', 'http.server', '8000'], {stdio:'inherit'})\""
+  },
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
